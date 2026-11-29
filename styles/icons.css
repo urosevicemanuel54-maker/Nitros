@@ -1,0 +1,70 @@
+/* Layout for the SVG icons — keeps glyph slots centred now that they hold
+   pictures instead of text characters. */
+
+.svg-icon {
+  display: block;
+  flex: none;
+}
+
+.search-glyph,
+.cr-icon,
+.chevron,
+.cat-chevron,
+.user-chevron,
+.server-verified,
+.nitro-mark,
+.back-arrow,
+.external,
+.verified,
+.nav-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.channel-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chat-actions button,
+.icon-btn,
+.dm-profile-btn,
+.sheet-close,
+.sheet-menu,
+.user-bell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primary-btn,
+.pill-btn,
+.banner-add-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.detail-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.orb-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+.boost-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.boost-link .chevron { color: #fff; }

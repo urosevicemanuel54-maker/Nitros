@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1e1f22" />
+    <title>Discord</title>
+    <link rel="stylesheet" href="styles/app.css" />
+    <link rel="stylesheet" href="styles/motion.css" />
+    <link rel="stylesheet" href="styles/icons.css" />
+    <script src="icons.js" defer></script>
+    <script src="banners.js" defer></script>
+    <script src="store.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <div class="workspace">
+        <nav class="server-rail" id="serverRail" aria-label="Servers"></nav>
+
+        <main class="main-panel">
+          <section class="screen" id="serverScreen">
+            <div class="screen-scroll">
+              <div class="banner">
+                <span class="banner-shape shape-one"></span>
+                <span class="banner-shape shape-two"></span>
+                <span class="banner-shape shape-three"></span>
+                <span class="banner-title">ROKORI</span>
+              </div>
+              <div class="server-body">
+                <div class="server-title-row">
+                  <span class="server-name" id="serverName">Rokori | 2016-2026</span>
+                  <span class="server-verified" data-icon="star" data-size="15"></span>
+                  <span class="chevron" data-icon="chevronRight" data-size="16"></span>
+                </div>
+                <p class="server-meta">157,337 Members <span>•</span> Community</p>
+                <div class="search-row">
+                  <label class="server-search">
+                    <span class="search-glyph" data-icon="search" data-size="18"></span>
+                    <input id="channelSearch" type="search" placeholder="Search" aria-label="Search channels" />
+                  </label>
+                  <button class="square-btn" id="inviteBtn" aria-label="Invite people"><span data-icon="personAdd" data-size="20"></span></button>
+                </div>
+                <div class="boost">
+                  <span>Boost Goal 🎉</span>
+                  <span class="boost-link">343 Boosts <span class="chevron" data-icon="chevronRight" data-size="14"></span></span>
+                </div>
+                <div class="section-divider"></div>
+                <div class="channels-roles"><span class="cr-icon" data-icon="list" data-size="16"></span>Channels &amp; Roles</div>
+                <div class="section-divider"></div>
+                <button class="category" id="categoryToggle" aria-label="Toggle channels">
+                  <span data-icon="megaphone" data-size="18"></span><span class="cat-chevron" data-icon="chevronDown" data-size="16"></span>
+                </button>
+                <ul class="channel-list" id="channelList"></ul>
+              </div>
+            </div>
+            <footer class="user-bar" data-user-bar></footer>
+          </section>
+
+          <section class="screen hidden" id="dmScreen">
+            <div class="screen-scroll">
+              <header class="dm-header">
+                <h1>Messages</h1>
+                <div class="dm-actions">
+                  <button class="square-btn" id="dmSearchBtn" aria-label="Search messages"><span data-icon="search" data-size="18"></span></button>
+                  <button class="pill-btn" id="addFriendsBtn"><span data-icon="personAdd" data-size="18"></span>Add Friends</button>
+                  <button class="square-btn brand" id="newDmBtn" aria-label="New direct message"><span data-icon="plus" data-size="20"></span></button>
+                </div>
+              </header>
+              <input class="dm-search-input hidden" id="dmSearchInput" type="search" placeholder="Search Messages" aria-label="Search messages" />
+              <div class="dm-carousel" id="dmCarousel"></div>
+              <div class="section-divider"></div>
+              <ul class="dm-list" id="dmList"></ul>
+            </div>
+            <footer class="user-bar" data-user-bar></footer>
+          </section>
+
+          <section class="screen hidden" id="chatScreen">
+            <header class="chat-header">
+              <button class="back-btn" id="backBtn" aria-label="Back">
+                <span class="back-arrow" data-icon="chevronLeft" data-size="22"></span>
+                <span class="back-badge">99</span>
+              </button>
+              <span class="chat-avatar" id="chatAvatar"></span>
+              <div class="chat-header-name" id="chatName"></div>
+              <div class="chat-actions">
+                <button id="callBtn" aria-label="Call"><span data-icon="phone" data-size="19"></span></button>
+                <button id="videoBtn" aria-label="Video call"><span data-icon="video" data-size="20"></span></button>
+                <button id="chatSearchBtn" aria-label="Search conversation"><span data-icon="search" data-size="18"></span></button>
+              </div>
+            </header>
+            <div class="messages" id="messageList"></div>
+            <div class="composer">
+              <button class="composer-icon" id="attachBtn" aria-label="Attach"><span data-icon="plus" data-size="22"></span></button>
+              <input id="messageInput" placeholder="Message" aria-label="Message" autocomplete="off" />
+              <button class="composer-icon" id="giftBtn" aria-label="Gift"><span data-icon="gift" data-size="20"></span></button>
+              <button class="composer-icon" id="emojiBtn" aria-label="Emoji"><span data-icon="emoji" data-size="20"></span></button>
+              <button class="composer-icon" id="sendBtn" aria-label="Send"><span data-icon="microphone" data-size="20"></span></button>
+            </div>
+          </section>
+        </main>
+      </div>
+
+      <!-- Profile sheet: own profile and other users -->
+      <div class="sheet-backdrop hidden" id="sheetBackdrop"></div>
+      <section class="profile-sheet hidden" id="profileSheet" aria-label="Profile"></section>
+      <section class="banner-sheet hidden" id="bannerSheet" aria-label="Profile Banner">
+        <div class="banner-sheet-inner">
+          <div class="sheet-handle"></div>
+          <h2>Profile Banner</h2>
+          <div class="banner-section">
+            <label class="banner-row color-row" for="bannerColor">
+              <span class="banner-row-label">Banner Color</span>
+              <span class="banner-color-wrap">
+                <span class="banner-color-chip" id="bannerColorChip"></span>
+                <input type="color" id="bannerColor" value="#413737" aria-label="Banner color" />
+                <span class="banner-hex" id="bannerHex">#413737</span>
+                <span class="chevron" data-icon="chevronRight" data-size="16"></span>
+              </span>
+            </label>
+            <div class="banner-presets" id="bannerPresets"></div>
+          </div>
+          <div class="banner-section">
+            <div class="banner-row">
+              <span class="banner-row-label">Add Banner</span>
+              <span class="nitro-mark" data-icon="nitro" data-size="18"></span>
+            </div>
+            <p class="banner-note">Every picture in the <code>img/banners</code> folder — all free.</p>
+            <div class="banner-subhead">
+              <span>Banners in folder</span>
+              <span class="banner-count" id="bannerCount"></span>
+            </div>
+            <div class="banner-gallery" id="bannerGallery"></div>
+            <button class="banner-add-btn" id="bannerAddBtn"><span data-icon="image" data-size="18"></span>Add Image Banner — Free</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="emoji-picker hidden" id="emojiPicker">
+        <button>🎀</button><button>🔥</button><button>🌽</button><button>💜</button>
+        <button>😂</button><button>👍</button><button>🎉</button><button>🐱</button>
+        <button>👋</button><button>✨</button><button>🍕</button><button>💬</button>
+      </div>
+      <div class="toast hidden" id="toast"></div>
+    </div>
+  </body>
+</html>

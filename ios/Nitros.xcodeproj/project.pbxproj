@@ -1,0 +1,338 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		ABCDEF0123456789ABCD0020 /* NitrosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0010 /* NitrosApp.swift */; };
+		ABCDEF0123456789ABCD0021 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0011 /* Theme.swift */; };
+		ABCDEF0123456789ABCD0022 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0012 /* Models.swift */; };
+		ABCDEF0123456789ABCD0023 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0013 /* AppStore.swift */; };
+		ABCDEF0123456789ABCD0024 /* Icons.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0014 /* Icons.swift */; };
+		ABCDEF0123456789ABCD0025 /* Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0015 /* Media.swift */; };
+		ABCDEF0123456789ABCD0026 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0016 /* Components.swift */; };
+		ABCDEF0123456789ABCD0027 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0017 /* RootView.swift */; };
+		ABCDEF0123456789ABCD0028 /* ServerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0018 /* ServerView.swift */; };
+		ABCDEF0123456789ABCD0029 /* MessagesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD0019 /* MessagesView.swift */; };
+		ABCDEF0123456789ABCD002A /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD001A /* ChatView.swift */; };
+		ABCDEF0123456789ABCD002B /* ProfileSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD001B /* ProfileSheet.swift */; };
+		ABCDEF0123456789ABCD002C /* BannerPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD001C /* BannerPickerSheet.swift */; };
+		ABCDEF0123456789ABCD002D /* Assets in Resources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD001D /* Assets */; };
+		ABCDEF0123456789ABCD002E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ABCDEF0123456789ABCD001E /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		ABCDEF0123456789ABCD0006 /* Nitros.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nitros.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ABCDEF0123456789ABCD0010 /* NitrosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NitrosApp.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD0011 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD0012 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD0013 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD0014 /* Icons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Icons.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD0015 /* Media.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Media.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD0016 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD0017 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD0018 /* ServerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerView.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD0019 /* MessagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesView.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD001A /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD001B /* ProfileSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSheet.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD001C /* BannerPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BannerPickerSheet.swift; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD001D /* Assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Assets; sourceTree = "<group>"; };
+		ABCDEF0123456789ABCD001E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ABCDEF0123456789ABCD0008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ABCDEF0123456789ABCD0002 = {
+			isa = PBXGroup;
+			children = (
+				ABCDEF0123456789ABCD0004 /* Nitros */,
+				ABCDEF0123456789ABCD0003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ABCDEF0123456789ABCD0003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ABCDEF0123456789ABCD0006 /* Nitros.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ABCDEF0123456789ABCD0004 /* Nitros */ = {
+			isa = PBXGroup;
+			children = (
+				ABCDEF0123456789ABCD0010 /* NitrosApp.swift */,
+				ABCDEF0123456789ABCD0011 /* Theme.swift */,
+				ABCDEF0123456789ABCD0012 /* Models.swift */,
+				ABCDEF0123456789ABCD0013 /* AppStore.swift */,
+				ABCDEF0123456789ABCD0014 /* Icons.swift */,
+				ABCDEF0123456789ABCD0015 /* Media.swift */,
+				ABCDEF0123456789ABCD0016 /* Components.swift */,
+				ABCDEF0123456789ABCD0017 /* RootView.swift */,
+				ABCDEF0123456789ABCD0018 /* ServerView.swift */,
+				ABCDEF0123456789ABCD0019 /* MessagesView.swift */,
+				ABCDEF0123456789ABCD001A /* ChatView.swift */,
+				ABCDEF0123456789ABCD001B /* ProfileSheet.swift */,
+				ABCDEF0123456789ABCD001C /* BannerPickerSheet.swift */,
+				ABCDEF0123456789ABCD001E /* Assets.xcassets */,
+				ABCDEF0123456789ABCD001D /* Assets */,
+			);
+			path = Nitros;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ABCDEF0123456789ABCD0005 /* Nitros */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ABCDEF0123456789ABCD000B /* Build configuration list for PBXNativeTarget "Nitros" */;
+			buildPhases = (
+				ABCDEF0123456789ABCD0007 /* Sources */,
+				ABCDEF0123456789ABCD0008 /* Frameworks */,
+				ABCDEF0123456789ABCD0009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Nitros;
+			productName = Nitros;
+			productReference = ABCDEF0123456789ABCD0006 /* Nitros.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ABCDEF0123456789ABCD0001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					ABCDEF0123456789ABCD0005 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = ABCDEF0123456789ABCD000A /* Build configuration list for PBXProject "Nitros" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ABCDEF0123456789ABCD0002;
+			productRefGroup = ABCDEF0123456789ABCD0003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ABCDEF0123456789ABCD0005 /* Nitros */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ABCDEF0123456789ABCD0009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABCDEF0123456789ABCD002E /* Assets.xcassets in Resources */,
+				ABCDEF0123456789ABCD002D /* Assets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ABCDEF0123456789ABCD0007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABCDEF0123456789ABCD0020 /* NitrosApp.swift in Sources */,
+				ABCDEF0123456789ABCD0021 /* Theme.swift in Sources */,
+				ABCDEF0123456789ABCD0022 /* Models.swift in Sources */,
+				ABCDEF0123456789ABCD0023 /* AppStore.swift in Sources */,
+				ABCDEF0123456789ABCD0024 /* Icons.swift in Sources */,
+				ABCDEF0123456789ABCD0025 /* Media.swift in Sources */,
+				ABCDEF0123456789ABCD0026 /* Components.swift in Sources */,
+				ABCDEF0123456789ABCD0027 /* RootView.swift in Sources */,
+				ABCDEF0123456789ABCD0028 /* ServerView.swift in Sources */,
+				ABCDEF0123456789ABCD0029 /* MessagesView.swift in Sources */,
+				ABCDEF0123456789ABCD002A /* ChatView.swift in Sources */,
+				ABCDEF0123456789ABCD002B /* ProfileSheet.swift in Sources */,
+				ABCDEF0123456789ABCD002C /* BannerPickerSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		ABCDEF0123456789ABCD000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		ABCDEF0123456789ABCD000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ABCDEF0123456789ABCD000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Nitros;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.nitros.discord;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ABCDEF0123456789ABCD000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Nitros;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.nitros.discord;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ABCDEF0123456789ABCD000A /* Build configuration list for PBXProject "Nitros" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABCDEF0123456789ABCD000C /* Debug */,
+				ABCDEF0123456789ABCD000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ABCDEF0123456789ABCD000B /* Build configuration list for PBXNativeTarget "Nitros" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABCDEF0123456789ABCD000E /* Debug */,
+				ABCDEF0123456789ABCD000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ABCDEF0123456789ABCD0001 /* Project object */;
+}

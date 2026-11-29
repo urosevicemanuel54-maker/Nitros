@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1246"/>
+      <stop offset="0.45" stop-color="#b4406b"/>
+      <stop offset="1" stop-color="#ff9a5a"/>
+    </linearGradient>
+    <linearGradient id="dune1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a2f57"/>
+      <stop offset="1" stop-color="#3a1636"/>
+    </linearGradient>
+    <linearGradient id="dune2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a1636"/>
+      <stop offset="1" stop-color="#180a20"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#sky)"/>
+  <circle cx="860" cy="150" r="72" fill="#ffd9a0" opacity="0.9"/>
+  <path d="M0 300c180-60 320 20 520-20s360-90 680-10v130H0Z" fill="url(#dune1)"/>
+  <path d="M0 350c220-40 360 20 560 0s340-40 640 20v30H0Z" fill="url(#dune2)"/>
+</svg>

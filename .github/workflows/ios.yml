@@ -1,0 +1,65 @@
+name: Build iOS IPA
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ipa:
+    name: Build unsigned IPA
+    runs-on: macos-15
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Make app icon
+        run: bash ios/Scripts/make-app-icon.sh
+
+      - name: Build for device (no signing)
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project ios/Nitros.xcodeproj \
+            -scheme Nitros \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath "$RUNNER_TEMP/build" \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Package IPA
+        run: |
+          APP="$RUNNER_TEMP/build/Build/Products/Release-iphoneos/Nitros.app"
+          if [ ! -d "$APP" ]; then
+            echo "Build product missing at $APP"
+            ls "$RUNNER_TEMP/build/Build/Products" || true
+            exit 1
+          fi
+          rm -rf "$RUNNER_TEMP/ipa"
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$APP" "$RUNNER_TEMP/ipa/Payload/"
+          cd "$RUNNER_TEMP/ipa"
+          zip -qry Nitros-unsigned.ipa Payload
+          ls -lh Nitros-unsigned.ipa
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: Nitros-unsigned-ipa
+          path: ${{ runner.temp }}/ipa/Nitros-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30

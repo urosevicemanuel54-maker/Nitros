@@ -1,0 +1,93 @@
+/* Narrow-screen layout for the Discord replica. */
+@media (max-width: 932px) {
+  .server-icon-list,
+  .member-list {
+    display: none;
+  }
+
+  .header-container {
+    left: 0;
+  }
+
+  .header-1 {
+    min-width: 140px;
+  }
+
+  .header-2 {
+    column-gap: 12px;
+  }
+
+  .search-bar-container,
+  .fa-inbox,
+  .fa-circle-question,
+  .fa-thumbtack,
+  .fa-users {
+    display: none;
+  }
+
+  .chat-list {
+    left: 0;
+    width: 180px;
+  }
+
+  .profile-bar {
+    left: 0;
+    width: 180px;
+  }
+
+  .message-log,
+  .bottom-bar {
+    margin-left: 180px;
+    width: calc(100% - 180px);
+  }
+
+  .bottom-bar {
+    left: 180px;
+    right: 0;
+    width: calc(100% - 180px);
+  }
+}
+
+@media (max-width: 600px) {
+  .chat-list,
+  .profile-bar {
+    display: none;
+  }
+
+  .header-container {
+    left: 0;
+  }
+
+  .header-1 {
+    min-width: 110px;
+    padding: 0 8px;
+  }
+
+  .message-log {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .bottom-bar {
+    left: 0;
+    width: 100%;
+    padding: 0 12px;
+  }
+
+  .message-header {
+    padding: 20px 12px 48px;
+  }
+
+  .message-header-1 {
+    font-size: 24px;
+  }
+
+  .video-preview {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .chat-message {
+    grid-template-columns: 44px 1fr;
+  }
+}
